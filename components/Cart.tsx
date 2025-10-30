@@ -1,0 +1,18 @@
+import React from 'react'
+import Image from 'next/image'
+import Link from 'next/link'
+
+const Cart = () => {
+  return (
+    <Link href="/" className='flex justify-center items-center gap-2' >
+    
+    <div className='relative w-8 h-8 md:w-5 md:h-5'>
+        <Image src="/cart.png" alt="cart" fill/>
+    </div>
+    <span>Cart (3)</span>
+
+    </Link>
+  )
+}
+
+export default Cart
